@@ -54,9 +54,6 @@
     <td align="center" valign="middle">
       <img src="https://media1.tenor.com/m/jeF3QATIpZYAAAAC/iron.gif" alt="Iron Man" width="120" />
     </td>
-    <td>
-      <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=AnshXCode&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true&layout=compact" alt="Top Languages" />
-    </td>
   </tr>
 </table>
 
